@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1030930062994",
+    "project_id": "trdo1211",
+    "storage_bucket": "trdo1211.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030930062994:android:d9e53123be9b68e8be904b",
+        "android_client_info": {
+          "package_name": "com.trdo.videoshort"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKup298vI05PNnGIojj6WWwHO1D7dKjqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
